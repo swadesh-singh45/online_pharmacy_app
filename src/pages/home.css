@@ -1,0 +1,41 @@
+.hero-box {
+  background: #eef7f9;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-img {
+  width: 150px;
+}
+
+.medicine-card {
+  border-radius: 10px;
+}
+
+.hero-text h3 {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .hero-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 20px;
+  }
+}
+
+
+.service-box {
+  background: #f8f9fa;
+  border-radius: 10px;
+  height: 100%;
+}
+
+.service-box h6 {
+  font-weight: 600;
+}
